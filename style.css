@@ -1,0 +1,528 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: "Montserrat", sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  position: sticky;
+  z-index: 1000;
+  top: 0;
+  background-color: #000000a8;
+  border-bottom: 0.1rem solid white;
+  animation: surgir-menu 2s ease forwards;
+}
+
+nav a p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-wrap: nowrap;
+}
+
+nav img {
+  display: inline-block;
+  width: 10rem;
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 21px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  direction: ltr;
+  font-feature-settings: "liga";
+  -webkit-font-feature-settings: "liga";
+  color: whitesmoke;
+  position: absolute;
+}
+
+.link-menu {
+  position: absolute;
+  text-decoration: none;
+  display: inline-block;
+  transform: translate(200%, 10%);
+  font-weight: bolder;
+  width: 12rem;
+  height: 4rem;
+  border-radius: 0.8rem;
+  left: 50%;
+  top: 1.2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  padding-bottom: 1rem;
+  border-bottom: 0.2rem solid transparent;
+}
+
+.link-1 {
+  transform: translateX(500%);
+}
+
+.link-2 {
+  transform: translateX(380%);
+}
+
+.link-3 {
+  transform: translateX(260%);
+}
+
+.link-4 {
+  transform: translateX(140%);
+}
+
+.link:visited {
+  border-bottom-color: rgb(83, 129, 146);
+  border-width: 0.3rem;
+  border-radius: 0.2rem;
+  font-weight: bolder;
+}
+
+.link-menu:hover {
+  border-bottom-color: rgba(6, 144, 172, 0.548);
+  border-width: 0.3rem;
+  border-radius: 0.2rem;
+  font-weight: bolder;
+  color: orange;
+}
+.link-menu p:hover {
+  transform: scale(1.2) translateX(-30%);
+}
+
+.icone-adv {
+  font-size: 4rem !important;
+  color: white;
+  left: 33rem;
+  top: 18.5rem;
+  transform: translateX(-3deg);
+}
+
+.text-explore-2 .icone-arrow {
+  position: absolute;
+  font-size: 4rem !important;
+  color: orangered;
+  top: -91.5rem;
+  left: 126.5rem;
+  transform: translateX(360deg);
+}
+
+.icone-ticket {
+  color: whitesmoke;
+  left: -2rem;
+  top: 1rem;
+}
+nav span:hover {
+  transform: rotate(-30deg) scale(1.2);
+  transition: 0.5s ease;
+}
+
+.icone-chat {
+  top: 1rem;
+  left: 15.5rem;
+}
+
+.icone-globo {
+  top: 1rem;
+  left: 27.5rem;
+}
+.icone-globo:hover {
+  transform: rotate(360deg);
+  transition: 0.6s ease;
+}
+.icone-sobre {
+  top: 1rem;
+  left: 44rem;
+}
+
+.icone-diamond {
+  bottom: 88.5rem;
+  left: 95rem;
+  font-size: 3.5rem !important;
+}
+
+.bg-hero video {
+  position: relative;
+  background-color: black;
+  height: 60rem;
+  bottom: 20rem;
+  width: 100%;
+  height: 100%;
+}
+
+.text-start {
+  position: relative;
+  z-index: 1000;
+}
+
+.text-start h1,
+.text-start p {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, 400%);
+  color: whitesmoke;
+}
+
+.text-start h1 {
+  position: absolute;
+  top: 20rem;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 4.5rem;
+  font-weight: bold;
+  font-family: "Shantell Sans", sans-serif;
+  background-color: #000000a8;
+  border-radius: 2rem;
+  width: 103rem;
+  text-align: center;
+  box-shadow: 0.2rem 0.2rem whitesmoke;
+  animation: border-mov 5s ease infinite;
+}
+
+.text-start p {
+  top: 25rem;
+  display: inline-block;
+  opacity: 0;
+  margin: 0 2rem;
+  vertical-align: middle;
+
+  filter: blur(10px);
+  transform: translateY(25px);
+
+  animation: aparecer 0.7s ease forwards;
+
+  animation-delay: calc(var(--i) * 0.6s);
+}
+.text-start p:nth-of-type(1) {
+  left: 20%;
+  top: 10rem;
+  transform: translate(50%, -50%);
+  font-weight: bolder;
+  font-size: 6rem;
+}
+.text-start p:nth-of-type(2) {
+  left: 52rem;
+  font-weight: bolder;
+  left: 36%;
+  top: 18rem;
+  transform: translate(50%, -50%);
+  font-size: 4rem;
+}
+.text-start p:nth-of-type(3) {
+  left: 59rem;
+  top: 23rem;
+  transform: translate(50%, -50%);
+  font-size: 7rem;
+  font-weight: bolder;
+}
+.text-start p:nth-of-type(4),
+.text-start p:nth-of-type(5),
+.text-start p:nth-of-type(6) {
+  left: 70rem;
+  top: 32rem;
+  font-weight: bolder;
+}
+.text-start p:nth-of-type(5) {
+  left: 75rem;
+}
+.text-start p:nth-of-type(6) {
+  left: 80rem;
+}
+.form-box {
+  position: relative;
+  width: 30rem;
+  min-height: 40rem;
+  padding: 2rem;
+  box-sizing: border-box;
+  top: 20rem;
+  z-index: 2;
+  display: none;
+}
+
+/* Bg 2 */
+
+.explore-alaska .bg-explore {
+  position: relative;
+  bottom: 28rem;
+  right: 2rem;
+  background-image: url(./pexels-njeromin-39732913.jpg);
+  background-position: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 80rem;
+  width: 120%;
+  transform: rotateZ(3deg);
+}
+
+.fundos {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  overflow: hidden;
+  transform: rotate(-50deg) scale(2);
+}
+
+.cards {
+  position: relative;
+  display: inline-block;
+  height: 20rem;
+  width: 18rem;
+  overflow: hidden;
+  background-color: black;
+  border-radius: 1rem;
+  z-index: 1;
+  left: 10rem;
+  animation: mov-card-1 ease 3s infinite;
+  transform: rotate(50deg);
+}
+
+.fundo-card-1 {
+  background-image: url("./wp11140479-4k-alaska-wallpapers.jpg");
+  animation: mudar-fundo-f1 8s ease-in infinite;
+}
+
+.card-image-2 {
+  height: 25rem;
+  width: 25rem;
+  left: 120rem;
+  bottom: 70rem;
+  animation: mov-card-2 ease 3s infinite;
+}
+
+.fundo-card-2 {
+  position: absolute;
+  transform: none;
+  object-fit: cover;
+  display: block;
+  z-index: 1000;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1.4) rotate(-50deg);
+  animation: mudar-fundo-f2 8s ease-in infinite;
+}
+
+.text-explore {
+  position: relative;
+}
+
+.text-explore h2,
+p {
+  position: absolute;
+  text-align: justify;
+  bottom: 80rem;
+  left: 30rem;
+  color: whitesmoke;
+}
+
+.text-explore h2 {
+  bottom: 88rem;
+  font-size: 2.5rem;
+  left: 36rem;
+}
+
+.text-explore h2 .realce {
+  color: #bb6b00;
+  font-size: 5rem;
+  margin: 0 1.2rem;
+}
+
+.text-explore p {
+  left: 35rem;
+  bottom: 78rem;
+  font-size: 1.2rem;
+  background-color: rgba(0, 0, 0, 0.331);
+  border-radius: 1.2rem;
+  padding: 1.3em;
+  box-shadow: 0.3rem 0.3rem rgba(255, 68, 0, 0.548);
+  font-weight: bold;
+}
+
+.text-explore-2 {
+  position: relative;
+  bottom: 10rem;
+  right: 30rem;
+  color: white;
+  text-align: justify;
+}
+
+.text-explore p:hover {
+  box-shadow: 0.1rem 0.1rem rgba(255, 68, 0, 0.548);
+  background-color: rgba(0, 0, 0, 0.976);
+  transition: ease 0.5s;
+}
+
+.text-explore-2 h2 {
+  position: absolute;
+  bottom: 88rem;
+  right: 0;
+  color: white;
+  font-size: 2.5rem;
+}
+
+.text-explore-2 p {
+  position: absolute;
+  bottom: 78rem;
+  left: 114rem;
+  font-size: 1.2rem;
+  background-color: rgba(0, 0, 0, 0.528);
+  box-shadow: 0.3rem 0.3rem rgba(255, 68, 0, 0.548);
+  padding: 1.3rem;
+  border-radius: 1.3rem;
+  font-weight: bold;
+}
+
+.text-explore-2 p:hover {
+  box-shadow: 0.1rem 0.1rem rgba(255, 68, 0, 0.548);
+  background-color: rgba(0, 0, 0, 0.976);
+  transition: ease 0.5s;
+}
+
+.text-explore-2 .realce {
+  color: #bb6b00;
+  font-size: 5rem;
+  margin: 0 1.2rem;
+}
+
+.content-2 {
+  position: relative;
+  top: 7.5rem;
+}
+
+@keyframes surgir-menu {
+  from {
+    opacity: -10;
+    transform: translateY(-100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(none);
+  }
+}
+
+@keyframes mov-card-2 {
+  from {
+    transform: translateX(20%) rotate(50deg);
+  }
+
+  50% {
+    transform: translateX(13%) rotate(50deg);
+  }
+
+  100% {
+    transform: translateX(20%) rotate(50deg);
+  }
+}
+
+@keyframes mov-card-1 {
+  from {
+    transform: translateX(-20%) rotate(50deg);
+  }
+
+  50% {
+    transform: translateX(-13%) rotate(50deg);
+  }
+
+  100% {
+    transform: translateX(-20%) rotate(50deg);
+  }
+}
+@keyframes mudar-fundo-f2 {
+  from {
+    background-image: url("https://media.gettyimages.com/id/1315924151/pt/foto/snow-capped-mountain-landscape-in-southeast-alaska.jpg?s=612x612&w=0&k=20&c=eJy-ez_i_BaEVBZZyeNcAtWdpUFHU1NEWerUc177qeU=");
+    background-size: cover;
+    background-position: 100%;
+    background-repeat: no-repeat;
+  }
+  50% {
+    background-image: url("https://media.istockphoto.com/id/1132999090/pt/foto/denali-alaska-usa.jpg?s=612x612&w=0&k=20&c=BCcEZ3AaKrmztSvIL0chSvHxqkYD3CYgt_aYAls0tj8=");
+    background-position: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  75% {
+    background-image: url("https://media.istockphoto.com/id/537762635/pt/foto/ao-nascer-do-sol-de-denali.jpg?s=612x612&w=0&k=20&c=qV6b-A0fgkVAZUtrpA38TzWucbs70FlaobpJtzeufVQ=");
+    background-position: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  90% {
+    background-image: url("https://media.gettyimages.com/id/147989127/pt/foto/sunrise-at-hubbard-glacier.jpg?s=612x612&w=0&k=20&c=3ApQogT08Odd3eIJ29gbc9vM1XvonwnVOCMU2FVd7Ek=");
+    background-position: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  100% {
+    background-image: url("https://media.gettyimages.com/id/1315924151/pt/foto/snow-capped-mountain-landscape-in-southeast-alaska.jpg?s=612x612&w=0&k=20&c=eJy-ez_i_BaEVBZZyeNcAtWdpUFHU1NEWerUc177qeU=");
+    background-size: cover;
+    background-position: 100%;
+    background-repeat: no-repeat;
+  }
+}
+@keyframes mudar-fundo-f1 {
+  from {
+    background-image: url("https://media.gettyimages.com/id/1498252195/pt/foto/woman-kayaking-in-glacier-bay-national-park-with-glacier-in-background.jpg?s=612x612&w=0&k=20&c=qJQq3hpLpIZ9_1LSt4BM88kmTVRyeOKm_jTvr7eEve4=");
+    background-size: cover;
+    background-position: 100%;
+    background-repeat: no-repeat;
+  }
+  50% {
+    background-image: url("https://wp.rotadeferias.com.br/wp-content/uploads/2019/10/Spencer-Kayak-View-Juno-Kim.jpg");
+    background-position: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  75% {
+    background-image: url("https://media.istockphoto.com/id/1347380771/photo/glacier-bay-cruise-alaska-nature-landscape-glacier-bay-national-park-in-alaska-usa-scenic.jpg?s=612x612&w=0&k=20&c=PxWxudADKfjw4eRpeDb3M2ZIoXNwZ4ph0TX7VoYBvhQ=");
+    background-position: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  90% {
+    background-image: url("https://images.pexels.com/photos/5429714/pexels-photo-5429714.jpeg?cs=tinysrgb&dpr=1&w=500");
+    background-position: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  100% {
+    background-image: url("https://media.gettyimages.com/id/1498252195/pt/foto/woman-kayaking-in-glacier-bay-national-park-with-glacier-in-background.jpg?s=612x612&w=0&k=20&c=qJQq3hpLpIZ9_1LSt4BM88kmTVRyeOKm_jTvr7eEve4=");
+    background-size: cover;
+    background-position: 100%;
+    background-repeat: no-repeat;
+  }
+}
+@keyframes border-mov {
+  from {
+    box-shadow: 0.3rem 0.3rem whitesmoke;
+  }
+  15% {
+    box-shadow: 0.5rem 0.5rem 0.5rem whitesmoke;
+  }
+  45% {
+    box-shadow: 0.5rem 0.5rem 0.8rem whitesmoke;
+  }
+}
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
