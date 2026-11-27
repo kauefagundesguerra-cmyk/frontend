@@ -17,6 +17,8 @@ header {
   background-color: #000000a8;
   border-bottom: 0.1rem solid white;
   animation: surgir-menu 2s ease forwards;
+  width: 120% !important;
+  left: 1rem;
 }
 
 nav a p {
@@ -147,17 +149,18 @@ nav span:hover {
 
 .icone-diamond {
   bottom: 88.5rem;
-  left: 95rem;
+  left: 126rem;
   font-size: 3.5rem !important;
 }
 
-.bg-hero video {
+.bg-hero iframe {
   position: relative;
   background-color: black;
-  height: 60rem;
-  bottom: 20rem;
-  width: 100%;
-  height: 100%;
+  border: none;
+  pointer-events: none;
+  width: 280rem;
+  height: 100rem;
+  transform: scale(1.5);
 }
 
 .text-start {
@@ -209,35 +212,36 @@ nav span:hover {
   top: 10rem;
   transform: translate(50%, -50%);
   font-weight: bolder;
-  font-size: 6rem;
+  font-size: 15rem;
 }
 .text-start p:nth-of-type(2) {
   left: 52rem;
   font-weight: bolder;
   left: 36%;
-  top: 18rem;
+  top: 25rem;
   transform: translate(50%, -50%);
-  font-size: 4rem;
+  font-size: 9rem;
 }
 .text-start p:nth-of-type(3) {
-  left: 59rem;
+  left: 108rem;
   top: 23rem;
   transform: translate(50%, -50%);
-  font-size: 7rem;
+  font-size: 13rem;
   font-weight: bolder;
 }
 .text-start p:nth-of-type(4),
 .text-start p:nth-of-type(5),
 .text-start p:nth-of-type(6) {
-  left: 70rem;
-  top: 32rem;
+  left: 67rem;
+  top: 47rem;
   font-weight: bolder;
+  font-size: 5rem;
 }
 .text-start p:nth-of-type(5) {
-  left: 75rem;
+  left: 88rem;
 }
 .text-start p:nth-of-type(6) {
-  left: 80rem;
+  left: 115rem;
 }
 .form-box {
   position: relative;
@@ -254,15 +258,15 @@ nav span:hover {
 
 .explore-alaska .bg-explore {
   position: relative;
-  bottom: 28rem;
-  right: 2rem;
+  bottom: 5rem;
+  right: 4rem;
   background-image: url(./pexels-njeromin-39732913.jpg);
   background-position: 100%;
   background-size: cover;
   background-repeat: no-repeat;
   height: 80rem;
-  width: 120%;
-  transform: rotateZ(3deg);
+  width: 170%;
+  transform: rotateZ(3deg) translateY(-25%);
 }
 
 .fundos {
